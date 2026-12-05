@@ -1,0 +1,301 @@
+﻿id_patrullaje,fecha,turno,division_policial,comisaria,sector_o_punto_critico,placa_vehiculo,km_recorridos_gps,pct_cumplimiento_cuadrante,microincidentes_registrados
+PAT-000001,2026-07-01,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-09,EPP-101,101.1,89.4,1
+PAT-000002,2026-07-01,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-102,82.7,87.0,1
+PAT-000003,2026-07-01,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-07,EPP-115,96.4,96.5,1
+PAT-000004,2026-07-02,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-07,EPP-100,39.8,74.8,0
+PAT-000005,2026-07-02,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-08,EPP-115,134.8,96.2,2
+PAT-000006,2026-07-02,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-08,EPP-112,82.8,86.7,2
+PAT-000007,2026-07-02,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-13,EPP-109,64.1,71.6,1
+PAT-000008,2026-07-03,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-09,EPP-109,83.7,77.4,1
+PAT-000009,2026-07-03,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-04,EPP-114,96.3,67.7,2
+PAT-000010,2026-07-03,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-07,EPP-110,137.3,99.5,1
+PAT-000011,2026-07-03,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-02,EPP-113,108.3,83.8,2
+PAT-000012,2026-07-04,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-01,EPP-104,67.5,93.5,1
+PAT-000013,2026-07-04,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-05,EPP-109,106.9,70.7,0
+PAT-000014,2026-07-04,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-13,EPP-107,130.6,93.8,2
+PAT-000015,2026-07-04,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-18,EPP-115,134.7,90.4,2
+PAT-000016,2026-07-05,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-25,EPP-108,99.4,79.6,1
+PAT-000017,2026-07-05,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-06,EPP-114,132.9,95.3,2
+PAT-000018,2026-07-05,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-05,EPP-105,39.7,65.9,2
+PAT-000019,2026-07-05,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-18,EPP-105,74.5,93.4,2
+PAT-000020,2026-07-06,Noche,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-101,138.7,58.7,0
+PAT-000021,2026-07-06,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-100,75.0,98.9,3
+PAT-000022,2026-07-06,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-107,123.4,94.3,2
+PAT-000023,2026-07-06,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-07,EPP-100,84.2,79.5,2
+PAT-000024,2026-07-07,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-02,EPP-111,63.7,67.0,2
+PAT-000025,2026-07-07,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-01,EPP-115,125.8,93.5,0
+PAT-000026,2026-07-07,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-01,EPP-100,140.0,99.9,2
+PAT-000027,2026-07-07,Tarde,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-01,EPP-109,93.3,91.9,2
+PAT-000028,2026-07-08,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-04,EPP-105,134.2,94.7,0
+PAT-000029,2026-07-08,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-07,EPP-107,61.0,80.8,2
+PAT-000030,2026-07-08,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-09,EPP-111,48.6,98.4,1
+PAT-000031,2026-07-08,Tarde,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-13,EPP-111,98.6,73.0,1
+PAT-000032,2026-07-09,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-10,EPP-107,105.5,86.6,2
+PAT-000033,2026-07-09,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-03,EPP-101,72.6,69.0,1
+PAT-000034,2026-07-09,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-18,EPP-112,105.5,83.2,1
+PAT-000035,2026-07-09,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-100,116.1,64.6,1
+PAT-000036,2026-07-10,Noche,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-14,EPP-115,93.0,84.6,2
+PAT-000037,2026-07-10,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-17,EPP-103,127.0,79.1,0
+PAT-000038,2026-07-10,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-23,EPP-106,49.1,66.0,2
+PAT-000039,2026-07-10,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-02,EPP-108,114.3,86.7,0
+PAT-000040,2026-07-11,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-06,EPP-101,108.9,72.5,1
+PAT-000041,2026-07-11,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-106,49.3,65.5,4
+PAT-000042,2026-07-11,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-112,71.8,85.6,1
+PAT-000043,2026-07-11,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-19,EPP-107,76.2,80.3,1
+PAT-000044,2026-07-12,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-25,EPP-112,129.9,77.2,2
+PAT-000045,2026-07-12,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-17,EPP-102,89.0,92.4,2
+PAT-000046,2026-07-12,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-04,EPP-101,76.6,86.8,1
+PAT-000047,2026-07-12,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-11,EPP-102,125.5,98.2,2
+PAT-000048,2026-07-13,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-01,EPP-110,50.4,97.4,2
+PAT-000049,2026-07-13,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-16,EPP-114,86.7,74.0,0
+PAT-000050,2026-07-13,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-14,EPP-112,83.2,99.3,0
+PAT-000051,2026-07-13,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-25,EPP-102,86.7,76.5,2
+PAT-000052,2026-07-14,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-23,EPP-107,101.5,73.4,0
+PAT-000053,2026-07-14,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-05,EPP-108,43.0,69.5,1
+PAT-000054,2026-07-14,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-11,EPP-112,48.4,70.3,1
+PAT-000055,2026-07-14,Tarde,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-01,EPP-102,49.6,87.4,1
+PAT-000056,2026-07-15,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-25,EPP-111,54.1,77.1,1
+PAT-000057,2026-07-15,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-03,EPP-104,129.2,81.6,0
+PAT-000058,2026-07-15,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-18,EPP-114,105.1,71.0,2
+PAT-000059,2026-07-15,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-01,EPP-103,55.2,66.4,0
+PAT-000060,2026-07-16,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-20,EPP-102,52.7,74.8,2
+PAT-000061,2026-07-16,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-01,EPP-112,53.6,68.1,1
+PAT-000062,2026-07-16,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-25,EPP-112,47.7,81.1,0
+PAT-000063,2026-07-16,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-22,EPP-105,56.7,77.7,1
+PAT-000064,2026-07-17,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-09,EPP-104,87.9,89.2,1
+PAT-000065,2026-07-17,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-05,EPP-115,39.1,93.0,0
+PAT-000066,2026-07-17,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-09,EPP-113,100.9,67.9,1
+PAT-000067,2026-07-17,Tarde,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-03,EPP-115,126.7,97.2,1
+PAT-000068,2026-07-18,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-24,EPP-107,41.4,74.7,2
+PAT-000069,2026-07-18,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-15,EPP-106,119.7,91.2,0
+PAT-000070,2026-07-18,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-01,EPP-109,54.4,72.3,1
+PAT-000071,2026-07-18,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-11,EPP-112,73.9,82.0,1
+PAT-000072,2026-07-19,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-21,EPP-113,99.9,77.9,2
+PAT-000073,2026-07-19,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-11,EPP-109,83.6,91.2,2
+PAT-000074,2026-07-19,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-11,EPP-115,38.9,73.8,0
+PAT-000075,2026-07-19,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-10,EPP-110,109.9,96.3,2
+PAT-000076,2026-07-20,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-11,EPP-107,88.7,83.6,1
+PAT-000077,2026-07-20,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-12,EPP-112,46.3,80.7,0
+PAT-000078,2026-07-20,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-22,EPP-105,90.9,73.5,2
+PAT-000079,2026-07-20,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-114,63.3,78.2,1
+PAT-000080,2026-07-21,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-23,EPP-109,37.1,76.3,0
+PAT-000081,2026-07-21,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-05,EPP-115,57.2,76.5,2
+PAT-000082,2026-07-21,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-09,EPP-107,47.6,96.2,2
+PAT-000083,2026-07-21,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-13,EPP-113,97.3,88.8,0
+PAT-000084,2026-07-22,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-19,EPP-115,117.9,82.4,1
+PAT-000085,2026-07-22,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-12,EPP-101,44.1,83.8,2
+PAT-000086,2026-07-22,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-25,EPP-103,96.6,91.1,0
+PAT-000087,2026-07-22,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-21,EPP-105,80.3,69.5,2
+PAT-000088,2026-07-23,Noche,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-112,64.8,77.7,2
+PAT-000089,2026-07-23,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-01,EPP-103,102.8,85.0,0
+PAT-000090,2026-07-23,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-17,EPP-107,72.4,99.5,2
+PAT-000091,2026-07-23,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-12,EPP-114,98.6,73.3,1
+PAT-000092,2026-07-24,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-12,EPP-104,45.7,70.4,0
+PAT-000093,2026-07-24,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-10,EPP-103,60.8,70.6,1
+PAT-000094,2026-07-24,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-24,EPP-103,54.6,75.0,0
+PAT-000095,2026-07-24,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-11,EPP-109,53.2,96.4,1
+PAT-000096,2026-07-25,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-12,EPP-115,43.4,83.4,1
+PAT-000097,2026-07-25,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-24,EPP-114,78.1,99.4,2
+PAT-000098,2026-07-25,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-03,EPP-110,46.8,78.9,1
+PAT-000099,2026-07-25,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-103,136.8,95.3,0
+PAT-000100,2026-07-26,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-22,EPP-103,120.8,74.0,0
+PAT-000101,2026-07-26,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-18,EPP-105,52.9,88.4,0
+PAT-000102,2026-07-26,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-15,EPP-113,132.6,84.5,0
+PAT-000103,2026-07-26,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-06,EPP-105,95.0,74.8,2
+PAT-000104,2026-07-27,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-01,EPP-112,115.8,71.5,2
+PAT-000105,2026-07-27,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-19,EPP-114,69.0,79.9,1
+PAT-000106,2026-07-27,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-23,EPP-100,88.3,73.5,0
+PAT-000107,2026-07-27,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-25,EPP-108,47.1,86.4,2
+PAT-000108,2026-07-28,Noche,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-18,EPP-103,65.3,85.3,0
+PAT-000109,2026-07-28,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-07,EPP-110,51.2,81.8,1
+PAT-000110,2026-07-28,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-22,EPP-108,90.9,66.8,1
+PAT-000111,2026-07-28,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-20,EPP-112,70.3,69.7,1
+PAT-000112,2026-07-29,Noche,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-12,EPP-111,41.7,99.6,1
+PAT-000113,2026-07-29,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-20,EPP-109,68.8,93.3,2
+PAT-000114,2026-07-29,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-11,EPP-104,61.7,88.9,0
+PAT-000115,2026-07-29,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-04,EPP-109,114.8,85.8,0
+PAT-000116,2026-07-30,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-17,EPP-104,84.5,79.4,1
+PAT-000117,2026-07-30,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-19,EPP-104,71.6,97.5,1
+PAT-000118,2026-07-30,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-16,EPP-105,122.2,98.8,2
+PAT-000119,2026-07-30,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-16,EPP-105,48.1,90.6,1
+PAT-000120,2026-07-31,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-11,EPP-105,133.5,71.3,1
+PAT-000121,2026-07-31,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-111,42.0,90.9,0
+PAT-000122,2026-07-31,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-07,EPP-104,95.3,94.5,1
+PAT-000123,2026-07-31,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-22,EPP-113,49.7,92.8,1
+PAT-000124,2026-08-01,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-16,EPP-114,56.2,70.7,0
+PAT-000125,2026-08-01,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-25,EPP-100,52.2,93.5,0
+PAT-000126,2026-08-01,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-09,EPP-101,104.8,83.3,0
+PAT-000127,2026-08-01,Tarde,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-25,EPP-105,72.7,95.7,1
+PAT-000128,2026-08-02,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-19,EPP-103,76.2,93.6,0
+PAT-000129,2026-08-02,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-18,EPP-111,81.1,78.2,0
+PAT-000130,2026-08-02,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-14,EPP-106,83.6,75.5,0
+PAT-000131,2026-08-02,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-02,EPP-109,113.5,82.6,1
+PAT-000132,2026-08-03,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-03,EPP-111,59.4,96.5,1
+PAT-000133,2026-08-03,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-07,EPP-107,75.3,84.0,2
+PAT-000134,2026-08-03,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-06,EPP-113,130.2,86.8,2
+PAT-000135,2026-08-03,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-07,EPP-106,47.3,97.9,0
+PAT-000136,2026-08-04,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-20,EPP-108,100.9,76.7,2
+PAT-000137,2026-08-04,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-23,EPP-110,49.6,92.8,1
+PAT-000138,2026-08-04,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-17,EPP-108,100.1,83.7,2
+PAT-000139,2026-08-04,Tarde,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-25,EPP-104,128.9,92.6,1
+PAT-000140,2026-08-05,Noche,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-108,50.9,50.7,1
+PAT-000141,2026-08-05,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-05,EPP-107,113.1,66.2,2
+PAT-000142,2026-08-05,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-25,EPP-107,94.8,91.7,2
+PAT-000143,2026-08-05,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-05,EPP-115,127.1,77.0,2
+PAT-000144,2026-08-06,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-13,EPP-113,121.2,68.9,1
+PAT-000145,2026-08-06,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-13,EPP-102,123.9,69.5,2
+PAT-000146,2026-08-06,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-15,EPP-111,76.7,92.9,1
+PAT-000147,2026-08-06,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-25,EPP-100,50.7,73.0,2
+PAT-000148,2026-08-07,Noche,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-21,EPP-114,110.8,90.2,2
+PAT-000149,2026-08-07,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-18,EPP-102,102.3,89.3,1
+PAT-000150,2026-08-07,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-07,EPP-113,92.0,73.8,1
+PAT-000151,2026-08-07,Tarde,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-10,EPP-110,71.3,71.4,1
+PAT-000152,2026-08-08,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-11,EPP-115,130.4,85.4,2
+PAT-000153,2026-08-08,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-101,77.1,81.2,0
+PAT-000154,2026-08-08,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-04,EPP-100,134.5,70.4,0
+PAT-000155,2026-08-08,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-01,EPP-114,96.6,82.7,1
+PAT-000156,2026-08-09,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-21,EPP-104,99.2,65.6,1
+PAT-000157,2026-08-09,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-108,126.6,97.6,2
+PAT-000158,2026-08-09,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-03,EPP-108,94.3,89.4,1
+PAT-000159,2026-08-09,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-13,EPP-101,131.9,89.8,2
+PAT-000160,2026-08-10,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-14,EPP-107,51.0,85.2,2
+PAT-000161,2026-08-10,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-01,EPP-103,98.7,79.8,0
+PAT-000162,2026-08-10,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-05,EPP-102,112.3,97.7,2
+PAT-000163,2026-08-10,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-01,EPP-114,132.2,80.8,0
+PAT-000164,2026-08-11,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-14,EPP-103,46.9,99.5,2
+PAT-000165,2026-08-11,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-115,123.1,69.4,0
+PAT-000166,2026-08-11,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-24,EPP-102,131.7,95.4,0
+PAT-000167,2026-08-11,Tarde,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-12,EPP-110,89.5,85.7,1
+PAT-000168,2026-08-12,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-25,EPP-112,76.9,66.9,0
+PAT-000169,2026-08-12,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-17,EPP-102,70.2,93.1,2
+PAT-000170,2026-08-12,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-105,35.5,54.2,3
+PAT-000171,2026-08-12,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-21,EPP-106,91.4,97.2,2
+PAT-000172,2026-08-13,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-20,EPP-113,71.4,77.1,2
+PAT-000173,2026-08-13,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-03,EPP-106,112.4,80.8,0
+PAT-000174,2026-08-13,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-19,EPP-103,58.6,80.8,2
+PAT-000175,2026-08-13,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-14,EPP-111,49.8,71.2,1
+PAT-000176,2026-08-14,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-09,EPP-107,87.3,79.7,2
+PAT-000177,2026-08-14,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-18,EPP-107,131.1,77.7,2
+PAT-000178,2026-08-14,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-22,EPP-100,96.0,87.1,1
+PAT-000179,2026-08-14,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-24,EPP-106,36.4,88.2,1
+PAT-000180,2026-08-15,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-08,EPP-101,53.7,98.6,1
+PAT-000181,2026-08-15,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-08,EPP-103,50.6,79.5,1
+PAT-000182,2026-08-15,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-12,EPP-100,44.0,99.9,1
+PAT-000183,2026-08-15,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-19,EPP-112,87.7,85.8,1
+PAT-000184,2026-08-16,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-25,EPP-105,42.0,91.2,1
+PAT-000185,2026-08-16,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-19,EPP-100,57.0,96.4,0
+PAT-000186,2026-08-16,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-108,56.5,71.7,1
+PAT-000187,2026-08-16,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-101,38.8,81.5,3
+PAT-000188,2026-08-17,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-14,EPP-113,94.3,67.3,2
+PAT-000189,2026-08-17,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-21,EPP-102,116.4,80.9,2
+PAT-000190,2026-08-17,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-108,90.1,80.4,1
+PAT-000191,2026-08-17,Tarde,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-05,EPP-106,77.1,84.6,2
+PAT-000192,2026-08-18,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-19,EPP-112,51.3,71.4,2
+PAT-000193,2026-08-18,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-23,EPP-109,125.5,98.1,1
+PAT-000194,2026-08-18,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-08,EPP-101,74.2,74.5,0
+PAT-000195,2026-08-18,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-15,EPP-103,102.6,79.3,2
+PAT-000196,2026-08-19,Noche,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-109,37.7,70.5,1
+PAT-000197,2026-08-19,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-23,EPP-100,110.2,88.1,0
+PAT-000198,2026-08-19,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-105,37.8,72.8,3
+PAT-000199,2026-08-19,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-06,EPP-108,59.3,88.5,1
+PAT-000200,2026-08-20,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-24,EPP-108,37.1,68.6,0
+PAT-000201,2026-08-20,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-110,119.0,71.2,3
+PAT-000202,2026-08-20,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-09,EPP-102,103.5,73.3,2
+PAT-000203,2026-08-20,Tarde,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-15,EPP-115,45.4,73.5,2
+PAT-000204,2026-08-21,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-16,EPP-101,110.8,94.9,2
+PAT-000205,2026-08-21,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-06,EPP-111,122.2,78.9,1
+PAT-000206,2026-08-21,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-08,EPP-103,105.1,72.2,2
+PAT-000207,2026-08-21,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-101,65.8,96.4,0
+PAT-000208,2026-08-22,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-16,EPP-101,36.4,68.0,1
+PAT-000209,2026-08-22,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-06,EPP-104,56.8,65.9,0
+PAT-000210,2026-08-22,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-11,EPP-107,54.1,85.4,0
+PAT-000211,2026-08-22,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-09,EPP-110,79.2,96.2,0
+PAT-000212,2026-08-23,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-17,EPP-103,120.8,77.0,2
+PAT-000213,2026-08-23,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-105,62.2,78.3,1
+PAT-000214,2026-08-23,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-112,97.0,74.4,0
+PAT-000215,2026-08-23,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-25,EPP-109,100.5,79.3,1
+PAT-000216,2026-08-24,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-18,EPP-102,93.0,80.3,1
+PAT-000217,2026-08-24,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-111,65.9,98.2,1
+PAT-000218,2026-08-24,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-24,EPP-109,115.2,69.9,2
+PAT-000219,2026-08-24,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-12,EPP-114,126.2,82.1,2
+PAT-000220,2026-08-25,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-24,EPP-106,128.9,93.0,2
+PAT-000221,2026-08-25,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-01,EPP-104,79.6,65.8,1
+PAT-000222,2026-08-25,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-107,63.2,84.0,4
+PAT-000223,2026-08-25,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-11,EPP-100,101.5,74.0,0
+PAT-000224,2026-08-26,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-04,EPP-109,49.6,94.2,0
+PAT-000225,2026-08-26,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-16,EPP-113,138.4,83.4,0
+PAT-000226,2026-08-26,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-108,53.0,74.5,0
+PAT-000227,2026-08-26,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-23,EPP-113,36.9,97.0,1
+PAT-000228,2026-08-27,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-19,EPP-102,47.4,85.2,0
+PAT-000229,2026-08-27,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-03,EPP-112,63.8,84.4,2
+PAT-000230,2026-08-27,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-113,103.4,49.7,1
+PAT-000231,2026-08-27,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-09,EPP-109,36.2,69.8,1
+PAT-000232,2026-08-28,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-11,EPP-110,129.5,95.6,1
+PAT-000233,2026-08-28,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-03,EPP-107,97.7,86.0,0
+PAT-000234,2026-08-28,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-05,EPP-103,104.8,71.1,0
+PAT-000235,2026-08-28,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-15,EPP-114,131.0,79.7,1
+PAT-000236,2026-08-29,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-18,EPP-103,75.2,83.2,1
+PAT-000237,2026-08-29,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-10,EPP-114,39.9,70.8,1
+PAT-000238,2026-08-29,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-03,EPP-103,112.5,67.9,0
+PAT-000239,2026-08-29,Tarde,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-07,EPP-101,98.3,73.6,1
+PAT-000240,2026-08-30,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-23,EPP-102,75.9,75.1,0
+PAT-000241,2026-08-30,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-17,EPP-112,72.3,90.2,0
+PAT-000242,2026-08-30,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-06,EPP-108,66.2,84.8,0
+PAT-000243,2026-08-30,Tarde,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-18,EPP-114,85.0,88.2,2
+PAT-000244,2026-08-31,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-15,EPP-103,133.4,90.6,0
+PAT-000245,2026-08-31,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-01,EPP-103,57.6,66.1,0
+PAT-000246,2026-08-31,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-07,EPP-104,62.5,85.8,1
+PAT-000247,2026-08-31,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-19,EPP-102,40.4,82.4,2
+PAT-000248,2026-09-01,Noche,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-01,EPP-102,97.7,76.7,0
+PAT-000249,2026-09-01,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-05,EPP-114,115.9,68.7,0
+PAT-000250,2026-09-01,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-02,EPP-103,42.9,90.5,1
+PAT-000251,2026-09-01,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-105,87.0,89.1,4
+PAT-000252,2026-09-02,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-16,EPP-112,80.7,73.6,0
+PAT-000253,2026-09-02,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-06,EPP-113,121.0,93.0,1
+PAT-000254,2026-09-02,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-09,EPP-105,107.9,74.5,1
+PAT-000255,2026-09-02,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-02,EPP-104,97.0,77.6,2
+PAT-000256,2026-09-03,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-16,EPP-109,44.6,97.1,1
+PAT-000257,2026-09-03,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-03,EPP-101,49.4,98.3,1
+PAT-000258,2026-09-03,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-14,EPP-104,81.8,71.5,0
+PAT-000259,2026-09-03,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-13,EPP-100,91.9,95.6,2
+PAT-000260,2026-09-04,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-18,EPP-115,111.9,93.2,1
+PAT-000261,2026-09-04,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-13,EPP-110,104.2,89.2,1
+PAT-000262,2026-09-04,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-11,EPP-100,124.2,73.7,2
+PAT-000263,2026-09-04,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-25,EPP-100,86.4,72.7,1
+PAT-000264,2026-09-05,Noche,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-115,138.7,98.0,4
+PAT-000265,2026-09-05,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-06,EPP-107,39.1,89.7,0
+PAT-000266,2026-09-05,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-09,EPP-107,132.2,71.3,2
+PAT-000267,2026-09-05,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-107,94.6,97.0,4
+PAT-000268,2026-09-06,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-06,EPP-111,38.6,89.4,0
+PAT-000269,2026-09-06,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-24,EPP-110,66.2,97.4,2
+PAT-000270,2026-09-06,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-23,EPP-100,137.0,98.0,2
+PAT-000271,2026-09-06,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-19,EPP-104,84.8,95.2,0
+PAT-000272,2026-09-07,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-06,EPP-109,123.7,76.2,1
+PAT-000273,2026-09-07,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-102,122.0,66.3,0
+PAT-000274,2026-09-07,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-01,EPP-107,97.6,73.1,2
+PAT-000275,2026-09-07,Tarde,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-11,EPP-100,47.7,67.7,2
+PAT-000276,2026-09-08,Noche,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-11,EPP-104,108.1,76.9,2
+PAT-000277,2026-09-08,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-02,EPP-110,111.1,67.3,0
+PAT-000278,2026-09-08,Manana,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-25,EPP-104,68.1,83.9,0
+PAT-000279,2026-09-08,Tarde,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-12,EPP-102,118.0,76.2,2
+PAT-000280,2026-09-09,Noche,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-11,EPP-103,100.7,96.0,1
+PAT-000281,2026-09-09,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-06,EPP-104,99.7,73.2,2
+PAT-000282,2026-09-09,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-21,EPP-115,37.6,95.5,1
+PAT-000283,2026-09-09,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-08,EPP-111,37.2,95.6,2
+PAT-000284,2026-09-10,Noche,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-10,EPP-112,90.5,97.9,2
+PAT-000285,2026-09-10,Manana,DIVPOL Este 1,Comisaria Huayrona,Punto Critico SJL-06,EPP-104,118.9,99.9,2
+PAT-000286,2026-09-10,Manana,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-112,71.8,91.9,4
+PAT-000287,2026-09-10,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-105,77.2,81.8,4
+PAT-000288,2026-09-11,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-21,EPP-107,100.9,95.6,2
+PAT-000289,2026-09-11,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-05,EPP-115,138.3,91.9,1
+PAT-000290,2026-09-11,Manana,DIVPOL Este 1,Comisaria Canto Rey,Punto Critico SJL-12,EPP-107,78.9,79.7,1
+PAT-000291,2026-09-11,Tarde,DIVPOL Este 1,Comisaria Zarate,Punto Critico SJL-23,EPP-102,112.4,73.4,2
+PAT-000292,2026-09-12,Noche,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-01,EPP-114,46.6,77.4,1
+PAT-000293,2026-09-12,Manana,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-23,EPP-107,65.2,75.4,0
+PAT-000294,2026-09-12,Manana,DIVPOL Este 1,Comisaria Mariscal Caceres,Punto Critico SJL-04,EPP-108,59.5,66.5,2
+PAT-000295,2026-09-12,Tarde,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-101,36.9,54.8,3
+PAT-000296,2026-09-13,Noche,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-06,EPP-113,75.4,88.8,1
+PAT-000297,2026-09-13,Manana,DIVPOL Este 1,Comisaria 10 de Octubre,Punto Critico SJL-12,EPP-112,57.9,98.2,2
+PAT-000298,2026-09-13,Manana,DIVPOL Este 1,Comisaria Caja de Agua,Punto Critico SJL-16,EPP-103,117.6,68.1,2
+PAT-000299,2026-09-13,Tarde,DIVPOL Este 1,Comisaria Bayovar,Punto Critico SJL-15,EPP-105,78.8,95.8,0
+PAT-000300,2026-09-14,Noche,DIVPOL Este 1,Comisaria Santa Elizabeth,Sector Santa Elizabeth,EPP-109,134.2,59.1,0

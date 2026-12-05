@@ -1,0 +1,36 @@
+id_sujeto,alias,nombre_ficticio,nacionalidad,rol_organizacion,banda_asociada,situacion_juridica,delito_imputado,comisaria_clean,fecha_ultimo_registro
+SUJ-001,'Cholo Mariana',Chema Hernando Campos,Peruana,Cobrador de cupos,Los Gallegos del Este,Requisitoriado / Buscado,Extorsión agravada,Comisaria Bayovar,2026-12-03
+SUJ-002,'Sombra Cándida',Arcelia Salinas-Gimeno,Colombiana,Cobrador de cupos,Tren de Aragua - Facción Este,No habido,Extorsión agravada,Comisaria 10 de Octubre,2026-12-03
+SUJ-003,'Gato Tecla',María Manuela del Asenjo,Peruana,Cabecilla,Banda del Cono Este,Requisitoriado / Buscado,Organización criminal,Comisaria Santa Elizabeth,2026-12-03
+SUJ-004,'Toro Trinidad',Socorro Cano Valcárcel,Venezolana,Lugarteniente,Banda del Cono Este,Requisitoriado / Buscado,Organización criminal,Comisaria Santa Elizabeth,2026-12-03
+SUJ-005,'Toro Jose Miguel',Dulce Almagro Martin,Peruana,Lugarteniente,Los Malditos de Bayovar,Detenido,Extorsión agravada,Comisaria Santa Elizabeth,2026-12-03
+SUJ-006,'Gato Marisol',Fausto Requena Cid,Colombiana,Cabecilla,Los Malditos de Bayovar,Detenido,Organización criminal,Comisaria Zarate,2026-12-03
+SUJ-007,'Tío Yésica',Simón Reig,Ecuatoriana,Cobrador de cupos,Banda del Cono Este,Prisión preventiva,Organización criminal,Comisaria Mariscal Caceres,2026-12-03
+SUJ-008,'El Chato Laura',José Luis Canals Pineda,Venezolana,Cobrador de cupos,Los Gallegos del Este,Prisión preventiva,Extorsión agravada,Comisaria Canto Rey,2026-12-03
+SUJ-009,'Flaco Buenaventura',Dionisia Giner Vendrell,Peruana,Coordinador logístico,Los Malditos de Bayovar,Requisitoriado / Buscado,Extorsión y sicariato,Comisaria Mariscal Caceres,2026-12-03
+SUJ-010,'Ruso Estrella',Dani Barral,Peruana,Lugarteniente,Banda del Cono Este,Requisitoriado / Buscado,Organización criminal,Comisaria Canto Rey,2026-12-03
+SUJ-011,'Ruso Eduardo',Maricela Conesa-Gilabert,Peruana,Cabecilla,Tren de Aragua - Facción Este,Requisitoriado / Buscado,Organización criminal,Comisaria Mariscal Caceres,2026-12-03
+SUJ-012,'Negro Valero',Maxi Andreu,Venezolana,Sicario,Banda del Cono Este,Prisión preventiva,Extorsión y sicariato,Comisaria Huayrona,2026-12-03
+SUJ-013,'Gato Jose Antonio',Hernán Zaragoza-Piquer,Colombiana,Cabecilla,Los Malditos de Bayovar,Requisitoriado / Buscado,Organización criminal,Comisaria Zarate,2026-12-03
+SUJ-014,'Flaco Anastasia',Milagros Samper Bayo,Colombiana,Lugarteniente,Los Gallegos del Este,Prisión preventiva,Extorsión agravada,Comisaria Canto Rey,2026-12-03
+SUJ-015,'Zorro Jessica',Victor de Milla,Venezolana,Sicario,Tren de Aragua - Facción Este,No habido,Organización criminal,Comisaria Santa Elizabeth,2026-12-03
+SUJ-016,'Culebra Nayara',Gerardo Cisneros Cerro,Ecuatoriana,Lugarteniente,Tren de Aragua - Facción Este,No habido,Extorsión agravada,Comisaria 10 de Octubre,2026-12-03
+SUJ-017,'Culebra Vito',Oriana del Puga,Peruana,Coordinador logístico,Los Injertos de Canto Grande,Detenido,Extorsión y sicariato,Comisaria Santa Elizabeth,2026-12-03
+SUJ-018,'Cholo Candela',Nayara Cuervo Sarmiento,Venezolana,Cobrador de cupos,Tren de Aragua - Facción Este,Detenido,Organización criminal,Comisaria Bayovar,2026-12-03
+SUJ-019,'Cholo Fito',Lidia Corral Arteaga,Venezolana,Cobrador de cupos,Los Malditos de Bayovar,Detenido,Extorsión y sicariato,Comisaria Santa Elizabeth,2026-12-03
+SUJ-020,'Zorro Guillermo',Yolanda Ema Carreño Rocha,Peruana,Cabecilla,Los Malditos de Bayovar,Requisitoriado / Buscado,Organización criminal,Comisaria Bayovar,2026-12-03
+SUJ-021,'Nene Lucía',Marcela Campos,Peruana,Coordinador logístico,Tren de Aragua - Facción Este,Requisitoriado / Buscado,Extorsión agravada,Comisaria Mariscal Caceres,2026-12-03
+SUJ-022,'Toro Encarnita',Vera Molins-Frutos,Venezolana,Sicario,Tren de Aragua - Facción Este,Detenido,Organización criminal,Comisaria Mariscal Caceres,2026-12-03
+SUJ-023,'Piraña Ibán',Nacho Carrera Ros,Peruana,Cobrador de cupos,Los Malditos de Bayovar,Requisitoriado / Buscado,Extorsión agravada,Comisaria Canto Rey,2026-12-03
+SUJ-024,'Sombra Marcia',Cruz Amor Vicens,Colombiana,Coordinador logístico,Los Injertos de Canto Grande,Detenido,Organización criminal,Comisaria Caja de Agua,2026-12-03
+SUJ-025,'Loco Encarnita',Noé Pepito Enríquez Novoa,Venezolana,Cabecilla,Los Gallegos del Este,Prisión preventiva,Organización criminal,Comisaria Santa Elizabeth,2026-12-03
+SUJ-026,'Toro Heraclio',Azahar Coll Sabater,Colombiana,Coordinador logístico,Los Gallegos del Este,Prisión preventiva,Extorsión y sicariato,Comisaria Mariscal Caceres,2026-12-03
+SUJ-027,'Sombra Eulalia',Tere Blanca Ferreras,Venezolana,Cobrador de cupos,Los Gallegos del Este,Requisitoriado / Buscado,Extorsión agravada,Comisaria Mariscal Caceres,2026-12-03
+SUJ-028,'Gato Tere',Tere Garay Reina,Venezolana,Cabecilla,Los Gallegos del Este,Detenido,Extorsión agravada,Comisaria 10 de Octubre,2026-12-03
+SUJ-029,'Mono Alfonso',Rubén del Bas,Colombiana,Lugarteniente,Los Malditos de Bayovar,Detenido,Organización criminal,Comisaria Canto Rey,2026-12-03
+SUJ-030,'Loco Cloe',Pili Ayuso Guardia,Venezolana,Lugarteniente,Los Gallegos del Este,No habido,Extorsión agravada,Comisaria Zarate,2026-12-03
+SUJ-031,'Sombra Leonor',Marco Gomila Roma,Peruana,Sicario,Los Injertos de Canto Grande,Prisión preventiva,Extorsión y sicariato,Comisaria Santa Elizabeth,2026-12-03
+SUJ-032,'Nene Juan Bautista',Mariano Carranza Luján,Venezolana,Cobrador de cupos,Banda del Cono Este,Detenido,Extorsión y sicariato,Comisaria Mariscal Caceres,2026-12-03
+SUJ-033,'Negro Gaspar',Edgardo Piñeiro Cervantes,Peruana,Sicario,Los Gallegos del Este,No habido,Extorsión agravada,Comisaria Santa Elizabeth,2026-12-03
+SUJ-034,'Mono Zoraida',Felicidad Valentín Ferrer,Venezolana,Cabecilla,Banda del Cono Este,No habido,Organización criminal,Comisaria Bayovar,2026-12-03
+SUJ-035,'Mono Rocío',Juliana Palomar Escudero,Ecuatoriana,Cabecilla,Banda del Cono Este,Detenido,Extorsión agravada,Comisaria Caja de Agua,2026-12-03

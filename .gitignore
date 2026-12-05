@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+rag/chroma_db/
+lakehouse/
+.env
