@@ -50,6 +50,15 @@ MESES_MAP = {
 }
 
 
+def _safe_json_loads(raw: str, default=None):
+    if default is None:
+        default = []
+    try:
+        return json.loads(raw)
+    except Exception:
+        return default
+
+
 async def invocar_mcp_stdio(tool_name: str, arguments: dict) -> dict:
     """Se conecta al servidor MCP local via stdio, lista herramientas e invoca la tool."""
     server_params = StdioServerParameters(
@@ -89,17 +98,8 @@ def enrutar_consulta_usuario(pregunta: str) -> tuple[str, dict]:
         "caja de agua",
         "10 de octubre",
     ]
-    comisaria_detectada = ""
-    for c in comisarias_conocidas:
-        if c in q:
-            comisaria_detectada = c
-            break
-
-    mes_detectado = None
-    for nombre_mes, num_mes in MESES_MAP.items():
-        if nombre_mes in q:
-            mes_detectado = num_mes
-            break
+    comisaria_detectada = next((c for c in comisarias_conocidas if c in q), "")
+    mes_detectado = next((num for nombre, num in MESES_MAP.items() if nombre in q), None)
 
     # 0a. Patrullaje GPS / recorridos de patrulleros
     if any(
@@ -151,14 +151,7 @@ def enrutar_consulta_usuario(pregunta: str) -> tuple[str, dict]:
         categoria = "TODAS"
         if "dinero" in q or "soles" in q or "dólar" in q or "dolar" in q:
             categoria = "DINERO"
-        elif (
-            "explosivo" in q
-            or "explosivos" in q
-            or "granada" in q
-            or "granadas" in q
-            or "arma" in q
-            or "armas" in q
-        ):
+        elif any(w in q for w in ["explosivo", "explosivos", "granada", "granadas", "arma", "armas"]):
             categoria = "EXPLOSIVOS_GRANADAS"
         elif "celular" in q or "celulares" in q:
             categoria = "CELULARES"
@@ -313,6 +306,10 @@ def enrutar_consulta_usuario(pregunta: str) -> tuple[str, dict]:
             "canto grande",
             "proceres",
             "próceres",
+            "robo",
+            "asalto",
+            "hurto",
+            "amenaza",
         ]
     ):
         return "buscar_notas_inteligencia", {"consulta": pregunta, "top_k": 5}
@@ -396,7 +393,11 @@ def _responder_especies_incautadas(comisaria: str, categoria: str, pregunta: str
 
     if pide_armas:
         df_exp = df_full[df_full["categoria_incautacion"] == "EXPLOSIVOS_GRANADAS"]
-        total_items = int(pd.to_numeric(df_exp.get("cantidad_items", 1), errors="coerce").fillna(1).sum()) if not df_exp.empty else 0
+        total_items = (
+            int(pd.to_numeric(df_exp.get("cantidad_items", 1), errors="coerce").fillna(1).sum())
+            if not df_exp.empty
+            else 0
+        )
         lineas = [
             "Consulta de **armas/explosivos incautados** en **Silver (`silver_incautaciones_10f`)**:\n",
             "- *Precisión del modelo:* En los 10 formatos se registran **granadas y explosivos** (`EXPLOSIVOS_GRANADAS`), dinero y celulares; no existe un catálogo separado de armas de fuego ni datos personales (nombres/DNI) de efectivos intervinientes por protección de datos (PII).\n",
@@ -555,9 +556,11 @@ def formatear_respuesta_chat(tool_name: str, datos: list[dict]) -> str:
     if tool_name == "buscar_notas_inteligencia":
         lineas = [f"Se recuperaron **{len(datos)}** notas de inteligencia desde **ChromaDB (RAG)** vía MCP:\n"]
         for r in datos:
+            dist = r.get("distancia_coseno")
+            sim_txt = f" | dist={dist}" if dist is not None else ""
             lineas.append(
-                f"- **{r['id_nota']}** ({r['fecha']} | {r['comisaria']} | Banda: **{r['banda_mencionada']}**, "
-                f"dist={r['distancia_coseno']}): {r['extracto']}"
+                f"- **{r.get('id_nota', 'NOTA')}** ({r.get('fecha', 'N/D')} | {r.get('comisaria', 'N/D')} | "
+                f"Banda: **{r.get('banda_mencionada', 'N/D')}**{sim_txt}): {r.get('extracto', '')}"
             )
         return "\n".join(lineas)
 
@@ -580,28 +583,34 @@ tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs([
 
 with tab1:
     filtro_com = st.text_input("Filtrar por comisaría (dejar vacío para ver todas)", "")
-    raw_gold = _consultar_resumen_comisarias_impl(filtro_com)
-    df_gold = pd.DataFrame(json.loads(raw_gold))
-    if not df_gold.empty:
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Comisarías", len(df_gold))
-        c2.metric("Total Galones", f"{df_gold['total_galones'].sum():,.2f}")
-        c3.metric("Alertas Combustible", int(df_gold["alertas_combustible"].sum()))
-        c4.metric(
-            "Extorsión Transportistas",
-            int(df_gold["casos_extorsion_transportistas"].sum()),
-        )
-        st.dataframe(df_gold, width="stretch")
-    else:
-        st.info("No hay registros para el filtro indicado.")
+    try:
+        raw_gold = _consultar_resumen_comisarias_impl(filtro_com)
+        df_gold = pd.DataFrame(_safe_json_loads(raw_gold, []))
+        if not df_gold.empty:
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("Comisarías", len(df_gold))
+            c2.metric("Total Galones", f"{df_gold['total_galones'].sum():,.2f}")
+            c3.metric("Alertas Combustible", int(df_gold["alertas_combustible"].sum()))
+            c4.metric(
+                "Extorsión Transportistas",
+                int(df_gold["casos_extorsion_transportistas"].sum()),
+            )
+            st.dataframe(df_gold, use_container_width=True)
+        else:
+            st.info("No hay registros para el filtro indicado.")
+    except Exception as exc:
+        st.error(f"Error al consultar la capa Gold: {exc}")
 
 with tab2:
     umbral = st.slider("Umbral mínimo de rendimiento (km/gal)", 2.0, 20.0, 10.0, 0.5)
-    raw_alertas = _auditar_alertas_combustible_impl(umbral)
-    df_alertas = pd.DataFrame(json.loads(raw_alertas))
-    st.write(f"Registros observados encontrados: **{len(df_alertas)}**")
-    if not df_alertas.empty:
-        st.dataframe(df_alertas, width="stretch")
+    try:
+        raw_alertas = _auditar_alertas_combustible_impl(umbral)
+        df_alertas = pd.DataFrame(_safe_json_loads(raw_alertas, []))
+        st.write(f"Registros observados encontrados: **{len(df_alertas)}**")
+        if not df_alertas.empty:
+            st.dataframe(df_alertas, use_container_width=True)
+    except Exception as exc:
+        st.error(f"Error al auditar combustible: {exc}")
 
 with tab3:
     st.subheader("Control de Cabecillas, Detenidos y Requisitoriados por Extorsión")
@@ -627,51 +636,88 @@ with tab3:
     rol_param = "" if filtro_rol == "Todos" else filtro_rol
     nac_param = "" if filtro_nac == "Todas" else filtro_nac
 
-    raw_suj = _consultar_sujetos_extorsion_impl(
-        situacion=sit_param, rol=rol_param, nacionalidad=nac_param
-    )
-    df_suj = pd.DataFrame(json.loads(raw_suj))
-
-    raw_est_nac = _estadistica_sujetos_impl(
-        agrupar_por="nacionalidad", situacion=sit_param
-    )
-    df_est_nac = pd.DataFrame(json.loads(raw_est_nac))
-
-    if not df_suj.empty:
-        m1, m2, m3 = st.columns(3)
-        m1.metric("Sujetos Filtrados", len(df_suj))
-        m2.metric(
-            "Extranjeros en Filtro",
-            int((df_suj["nacionalidad"] != "Peruana").sum()),
+    try:
+        raw_suj = _consultar_sujetos_extorsion_impl(
+            situacion=sit_param, rol=rol_param, nacionalidad=nac_param
         )
-        m3.metric(
-            "Cabecillas en Filtro",
-            int((df_suj["rol_organizacion"] == "Cabecilla").sum()),
+        df_suj = pd.DataFrame(_safe_json_loads(raw_suj, []))
+
+        raw_est_nac = _estadistica_sujetos_impl(
+            agrupar_por="nacionalidad", situacion=sit_param
         )
+        df_est_nac = pd.DataFrame(_safe_json_loads(raw_est_nac, []))
 
-        if not df_est_nac.empty:
-            st.markdown("**Conteo por Nacionalidad (según situación seleccionada)**")
-            st.bar_chart(df_est_nac.set_index("dimension")["total_identificados"])
+        if not df_suj.empty:
+            m1, m2, m3 = st.columns(3)
+            m1.metric("Sujetos Filtrados", len(df_suj))
+            m2.metric(
+                "Extranjeros en Filtro",
+                int((df_suj["nacionalidad"] != "Peruana").sum()),
+            )
+            m3.metric(
+                "Cabecillas en Filtro",
+                int((df_suj["rol_organizacion"] == "Cabecilla").sum()),
+            )
 
-        st.dataframe(df_suj, width="stretch")
-    else:
-        st.info("No se encontraron sujetos con los filtros seleccionados.")
+            if not df_est_nac.empty:
+                st.markdown("**Conteo por Nacionalidad (según situación seleccionada)**")
+                st.bar_chart(df_est_nac.set_index("dimension")["total_identificados"])
+
+            st.dataframe(df_suj, use_container_width=True)
+        else:
+            st.info("No se encontraron sujetos con los filtros seleccionados.")
+    except Exception as exc:
+        st.error(f"Error al consultar sujetos vinculados: {exc}")
 
 with tab4:
-    consulta_rag = st.text_input(
-        "Consulta semántica sobre notas de inteligencia",
-        "extorsion a transportistas y cobro de cupos en Canto Grande o Wiesse",
-    )
-    top_k = st.slider("Cantidad de notas a recuperar (top_k)", 1, 10, 5)
-    if st.button("Buscar en notas de inteligencia"):
-        raw_rag = _buscar_notas_inteligencia_impl(consulta_rag, top_k)
-        resultados = json.loads(raw_rag)
-        for item in resultados:
-            with st.expander(
-                f"{item.get('id_nota')} | {item.get('comisaria')} | Banda: "
-                f"{item.get('banda_mencionada')} | dist={item.get('distancia_coseno')}"
-            ):
-                st.write(item.get("extracto"))
+    st.subheader("Búsqueda Semántica sobre Notas de Inteligencia (ChromaDB / RAG)")
+    with st.form("form_rag_semantico"):
+        consulta_rag = st.text_input(
+            "Consulta semántica sobre notas de inteligencia",
+            "extorsion a transportistas y cobro de cupos en Canto Grande o Wiesse",
+        )
+        top_k = st.slider("Cantidad de notas a recuperar (top_k)", 1, 10, 5)
+        ejecutar_rag = st.form_submit_button("Buscar en notas de inteligencia", type="primary")
+
+    if ejecutar_rag:
+        texto_q = (consulta_rag or "").strip()
+        if not texto_q:
+            st.warning("Escribe una consulta antes de buscar.")
+        else:
+            try:
+                raw_rag = _buscar_notas_inteligencia_impl(texto_q, int(top_k))
+                resultados = _safe_json_loads(raw_rag, [])
+                if not resultados:
+                    st.warning(
+                        "La búsqueda semántica no devolvió notas. "
+                        "Prueba con una frase más descriptiva (ej. 'robo agravado a transeúntes en SJL') "
+                        "o verifica que la colección en ChromaDB tenga documentos."
+                    )
+                else:
+                    st.success(f"Se recuperaron **{len(resultados)}** nota(s) más cercanas semánticamente:")
+                    for idx, item in enumerate(resultados, start=1):
+                        dist = item.get("distancia_coseno")
+                        if dist is not None:
+                            sim_pct = max(0.0, min(100.0, (1.0 - float(dist)) * 100.0))
+                            metric_txt = f"dist={dist} (~{sim_pct:.1f}% similitud)"
+                        else:
+                            metric_txt = "dist=N/D"
+
+                        titulo = (
+                            f"{idx}. {item.get('id_nota', 'NOTA')} | "
+                            f"{item.get('comisaria', 'Sin comisaría')} | "
+                            f"Banda: {item.get('banda_mencionada', 'N/D')} | {metric_txt}"
+                        )
+                        with st.expander(titulo, expanded=(idx == 1)):
+                            st.write(item.get("extracto", "Sin extracto."))
+                            meta_vis = {
+                                k: v
+                                for k, v in item.items()
+                                if k not in ("extracto",)
+                            }
+                            st.caption(f"Metadatos: {json.dumps(meta_vis, ensure_ascii=False)}")
+            except Exception as exc:
+                st.error(f"Error al ejecutar la búsqueda semántica en ChromaDB: {exc}")
 
 with tab5:
     render_seccion_10_formatos()
@@ -752,23 +798,28 @@ with tab6:
                 st.markdown(respuesta_texto)
                 st.session_state.mensajes_mcp.append({"role": "assistant", "content": respuesta_texto})
             else:
-                with st.spinner(f"Invocando herramienta MCP `{tool_name}` vía stdio..."):
-                    traza = asyncio.run(invocar_mcp_stdio(tool_name, args))
-                    datos_parsed = json.loads(traza["respuesta_cruda"])
-                    respuesta_texto = formatear_respuesta_chat(tool_name, datos_parsed)
-                    traza_resumen = {
-                        "herramientas_descubiertas_en_servidor": traza["herramientas_mcp"],
-                        "tool_invocada": traza["tool_invocada"],
-                        "argumentos_enviados": traza["argumentos"],
-                        "total_registros_devueltos": len(datos_parsed),
-                        "muestra_payload": datos_parsed[:3],
-                    }
-                    st.markdown(respuesta_texto)
-                    with st.expander("🔍 Ver traza técnica MCP (Protocolo & Payload JSON)"):
-                        st.json(traza_resumen)
+                try:
+                    with st.spinner(f"Invocando herramienta MCP `{tool_name}` vía stdio..."):
+                        traza = asyncio.run(invocar_mcp_stdio(tool_name, args))
+                        datos_parsed = _safe_json_loads(traza["respuesta_cruda"], [])
+                        respuesta_texto = formatear_respuesta_chat(tool_name, datos_parsed)
+                        traza_resumen = {
+                            "herramientas_descubiertas_en_servidor": traza["herramientas_mcp"],
+                            "tool_invocada": traza["tool_invocada"],
+                            "argumentos_enviados": traza["argumentos"],
+                            "total_registros_devueltos": len(datos_parsed),
+                            "muestra_payload": datos_parsed[:3],
+                        }
+                        st.markdown(respuesta_texto)
+                        with st.expander("🔍 Ver traza técnica MCP (Protocolo & Payload JSON)"):
+                            st.json(traza_resumen)
 
-                st.session_state.mensajes_mcp.append({
-                    "role": "assistant",
-                    "content": respuesta_texto,
-                    "traza": traza_resumen,
-                })
+                    st.session_state.mensajes_mcp.append({
+                        "role": "assistant",
+                        "content": respuesta_texto,
+                        "traza": traza_resumen,
+                    })
+                except Exception as exc:
+                    err_msg = f"Error al invocar la herramienta MCP `{tool_name}`: {exc}"
+                    st.error(err_msg)
+                    st.session_state.mensajes_mcp.append({"role": "assistant", "content": err_msg})
